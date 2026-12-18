@@ -5,3 +5,5 @@
 *.pyc
 .ipynb_checkpoints/
 __pycache__/
+Procesamiento de Lenguaje Natural/final_project/dataset/
+Procesamiento de Lenguaje Natural/final_project/cache/

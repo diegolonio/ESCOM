@@ -1,0 +1,22 @@
+[project]
+name = "product-search"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "bm25s>=0.3.17",
+    "es-core-news-md",
+    "fastapi>=0.165.1",
+    "gensim>=4.4.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "spacy>=3.8.18",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[tool.uv.sources]
+es-core-news-md = { url = "https://github.com/explosion/spacy-models/releases/download/es_core_news_md-3.8.0/es_core_news_md-3.8.0-py3-none-any.whl" }
